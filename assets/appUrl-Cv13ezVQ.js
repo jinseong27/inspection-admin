@@ -1,0 +1,1 @@
+function e(e=window.location){return`${e.origin}${e.pathname}#/download`}export{e as t};
