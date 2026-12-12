@@ -8,18 +8,25 @@
     <meta name="theme-color" content="#0369A1" />
     <meta name="description" content="나루에어테크 상차 검수 관리자 페이지" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin="anonymous" />
+    <!--
+      글꼴 CSS 는 npm 에 올라간 pretendard@1.3.9 의 원본 파일을 그대로 받는다(npm 판은 바꿀 수 없다).
+      jsDelivr 가 그때그때 만드는 .min.css 는 내용이 바뀔 수 있어 integrity 를 걸면 안 된다.
+      integrity 는 실제 파일의 sha384 이다. 버전을 바꾸면 다시 계산한다:
+        curl -s <주소> | openssl dgst -sha384 -binary | openssl base64 -A
+    -->
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
-      crossorigin
+      href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css"
+      integrity="sha384-uR1wgObmx89ZQ4VVXHdzjbDJZ1PvBK01K+E3GebmaBKdZ87qRJvBWPoPbzWeEd5T"
+      crossorigin="anonymous"
     />
     <title>나루에어테크 상차 검수</title>
-    <script type="module" crossorigin src="./assets/index-CTMIO-hP.js"></script>
+    <script type="module" crossorigin src="./assets/index-BvPaHV7y.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-Dl_DZoUm.js">
     <link rel="modulepreload" crossorigin href="./assets/react-D40NQ3EN.js">
     <link rel="modulepreload" crossorigin href="./assets/supabase-IFZfILTj.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-4FKN8o5Y.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-DQIQ-k3C.css">
   </head>
   <body>
     <div id="root"></div>
